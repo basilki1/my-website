@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="style1.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEON VAULT</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ================= SPLASH ================= */
+#splash {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: url('images/splash.jpg') center/cover no-repeat;
+  z-index: 9999;
+  animation: zoomIn 1.2s forwards;
+}
+
+@keyframes zoomIn {
+  0% {transform: scale(1); opacity: 1;} 
+  100% {transform: scale(1.5); opacity: 0;}
+}
+
+/* ================= HERO ================= */
+.hero {
+  height: 100vh;
+  background: url('images/hero.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 70px;
+  letter-spacing: 5px;
+  background: rgba(0,0,0,0.5);
+  padding: 20px 40px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  text-shadow: 0 0 20px #fff, 0 0 40px #0ff;
+}
+
+/* ======= GLOW TEXT ======= */
+.glow-text {
+  margin-top: 20px;
+  max-width: 900px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #fff;
+  text-shadow: 
+    0 0 5px #0ff,
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px #00f;
+  animation: glowPulse 3s infinite alternate;
+}
+
+@keyframes glowPulse {
+  0% {opacity: 0.7; transform: scale(1);}
+  100% {opacity: 1; transform: scale(1.02);}
+}
+
+/* Scroll indicator */
+.scroll-down {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  opacity: 0.7;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {transform: translate(-50%,0);} 
+  50% {transform: translate(-50%,10px);} 
+}
+
+/* ================= GALLERY ================= */
+.gallery {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  background: #000;
+}
+
+.gallery a {
+  display: block;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: 0.5s ease;
+  filter: grayscale(15%);
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+  filter: grayscale(0%);
+  box-shadow: 0 15px 40px rgba(255,255,255,0.15);
+}
+
+/* ================= CONTACT ================= */
+.contact {
+  text-align: center;
+  padding: 50px;
+  font-size: 14px;
+  opacity: 0.6;
+  letter-spacing: 1px;
+}
+
+.contact:hover {
+  opacity: 1;
+}
+
+/* ================= WHATSAPP ================= */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px 18px;
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+</style>
+</head>
+
+<body>
+
+<!-- SPLASH -->
+<div id="splash"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>NEON VAULT</h1>
+
+  <div class="glow-text">
+    Versatile and high-energy professional with 1+ years of experience in the fashion industry. 
+    Standing at 187cm with a refined physique, I specialize in seamlessly transitioning across diverse styles—ranging from high-end Streetwear to Sophisticated Casual and Athletics. 
+    Formerly based in Irbid and currently operating as a freelance talent, I offer a blend of technical posing expertise and a strong editorial presence, dedicated to elevating brand identity through freelance collaborative projects.
+  </div>
+
+  <div class="scroll-down">Scroll Down ↓</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+
+  <a href="https://www.instagram.com/reel/DVOPZ5PDEG7/?igsh=c2R3Y2Y0dTBuYnM0"><img src="BESO.jpeg" alt=""></a>
+  <a href="https://www.instagram.com/reel/DVOrmEqjAe1/?igsh=YngxdWNnbnlzYzJ2"><img src="BESO4.jpeg" alt=""></a>
+  <a href="https://www.instagram.com/p/DVY731ADGrz/?img_index=3&igsh=MWQ3cWV6Zm9oemhvMQ=="><img src="BESO5.jpeg" alt=""></a>
+  <a href="https://www.instagram.com/p/DVVvwWEjBc4/?img_index=3&igsh=ZG40cXI4dXpxZGZn"><img src="BESO6.jpeg" alt=""></a>
+
+  <a href="https://www.instagram.com/p/DVRmI9IjPWV/?img_index=4&igsh=NG41Mm9hdTMwOGl3"><img src="BESO7.jpeg" alt=""></a>
+  <a href="https://www.instagram.com/reel/DVQqq1qDBwG/?igsh=MTM3OWNqZnJuNWpjZQ=="><img src="BESO2.jpeg" alt=""></a>
+  <a href="https://www.instagram.com/reel/DVWWwU9jFuq/?igsh=d3l4YTN2NmE5a2c4"><img src="BESO3.jpeg" alt=""></a>
+  <a href="https://www.instagram.com/p/DRjJa-BlVvf/?igsh=ZzEyZWtybTU5NHF5"><img src="BESO8.jpeg" alt=""></a>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <p>WhatsApp: 0777121415</p>
+  <p>Phone: 0777121415</p>
+</section>
+
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp" href="https://wa.me/962777121415">💬</a>
+
+<!-- JS -->
+<script>
+setTimeout(() => {
+  document.getElementById('splash').style.display = 'none';
+}, 1200);
+</script>
+
+</body>
+</html>
